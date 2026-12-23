@@ -19,3 +19,23 @@ scikit-learn>=1.3.0
 
 # Model serialization and persistence
 joblib>=1.3.0
+
+# YAML parser for dataset configurations
+pyyaml>=6.0
+
+# ==============================================================================
+# Module 2: Wood Defect Detection - Deep Learning Object Detection Dependencies
+# ==============================================================================
+
+# State-of-the-art computer vision and YOLOv8 object detection framework
+ultralytics>=8.0.0
+
+# ==============================================================================
+# Module 5: Web User Interface Dependencies
+# ==============================================================================
+
+# Streamlit web application framework for interactive data science / ML apps
+streamlit>=1.28.0
+
+# Pillow image library (used by Streamlit for image display and manipulation)
+Pillow>=9.0.0

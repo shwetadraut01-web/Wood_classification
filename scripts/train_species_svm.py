@@ -43,6 +43,7 @@ if PROJECT_ROOT not in sys.path:
 
 from src.preprocessing import preprocess_image
 from src.texture_features import extract_texture_vector, get_feature_names, FEATURE_NAMES
+from scripts.verify_species_training_readiness import require_verified_species_labels
 
 # Directory Paths
 DATA_DIR = os.path.join(PROJECT_ROOT, "data")
@@ -259,6 +260,7 @@ def print_confusion_matrix(cm: np.ndarray, labels: List[str]):
 
 
 def train_and_evaluate():
+    require_verified_species_labels()
     print("=" * 82)
     print(" WOOD SPECIES BASELINE SVM CLASSIFIER (GLCM + LBP) ")
     print("=" * 82)

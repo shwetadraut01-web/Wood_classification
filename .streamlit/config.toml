@@ -1,0 +1,13 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = false
+
+[theme]
+base="light"
+primaryColor="#7f4f24"
+backgroundColor="#f4ede4"
+secondaryBackgroundColor="#ffffff"
+textColor="#4a3b32"
+font="sans serif"

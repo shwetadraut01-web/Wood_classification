@@ -106,5 +106,32 @@ def test_svm_pipeline_functionality():
     print("=" * 75)
 
 
+def test_species_classifier_calibration_and_diagnostics():
+    from src.species_classifier import WoodSpeciesClassifier, calibrate_svm_margins, compute_texture_diagnostics
+    
+    # Test temperature-scaled calibration
+    classes = ["oak", "pine", "walnut", "sheesham", "mahogany"]
+    margins = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
+    probs = calibrate_svm_margins(classes, margins, temperature=2.0)
+    assert len(probs) == 5
+    assert np.isclose(sum(probs.values()), 100.0, atol=0.2)
+    assert probs["mahogany"] > probs["oak"]
+
+    # Test texture diagnostics calculation
+    sample_tex = {
+        "glcm_contrast_mean": 148.71,
+        "glcm_homogeneity_mean": 0.1883,
+        "lbp_uniform_ratio": 0.942,
+        "lbp_histogram_entropy": 2.86,
+    }
+    diag = compute_texture_diagnostics(sample_tex)
+    assert "grain_contrast_descriptor" in diag
+    assert "surface_uniformity_descriptor" in diag
+    assert diag["contrast_val"] == 148.71
+    assert diag["entropy_bits"] == 2.86
+
+
 if __name__ == "__main__":
     test_svm_pipeline_functionality()
+    test_species_classifier_calibration_and_diagnostics()
+
