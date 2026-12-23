@@ -21,6 +21,8 @@ data/wood_species/metadata/*cache*.npz
 
 # Model artifacts
 models/*.joblib
+!models/species_svm_pipeline.joblib
+!models/provisional_surface_svm.joblib
 
 # IDE/editor
 .vscode/
