@@ -1,16 +1,8 @@
 # AI-Based Wood Analysis & Furniture Recommendation System
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/Detection-YOLOv8n%20(Ultralytics)-00FFFF)
-![scikit-learn](https://img.shields.io/badge/ML-scikit--learn%20%7C%20SVM-F7931E?logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/CV-OpenCV%20%7C%20scikit--image-5C3EE8?logo=opencv&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Academic%20Prototype-7f4f24)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://woodclassification-ile87dncmgcqhdrramkboc.streamlit.app/)
-
-An integrated, multi-modular computer vision and decision-support framework that automates **botanical wood species identification**, **surface defect detection**, **optical moisture condition screening**, **transparent visual quality grading**, and **explainable furniture suitability recommendation** from standard RGB wood surface images.
-
 > **Live Web App:** Try the deployed dashboard here → **[https://woodclassification-ile87dncmgcqhdrramkboc.streamlit.app/](https://woodclassification-ile87dncmgcqhdrramkboc.streamlit.app/)**
+>
+> An integrated, multi-modular computer vision and decision-support framework that automates **botanical wood species identification**, **surface defect detection**, **optical moisture condition screening**, **transparent visual quality grading**, and **explainable furniture suitability recommendation** from standard RGB wood surface images.
 
 > **Academic Prototype Disclaimer:** This system performs **2D visual surface analysis** using classical computer vision, deep learning object detection, and transparent engineering heuristics. It does **not** replace certified commercial lumber grading standards (e.g., NHLA, EN 1310, ASTM), calibrated physical moisture meters, or structural engineering load calculations.
 
